@@ -85,7 +85,8 @@ file with the appropriate project name.
 
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+<img width="1031" height="786" alt="Screenshot 2026-11-30 154636" src="https://github.com/user-attachments/assets/bd390827-cb0c-467c-ab33-fa7ef0d402df" />
+
 
 ## OUTPUT:
 <img width="1012" height="707" alt="image" src="https://github.com/user-attachments/assets/e4c0ce45-a275-4077-8afd-8cc9b86b46db" />
